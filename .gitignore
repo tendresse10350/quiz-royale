@@ -1,0 +1,43 @@
+# Flutter
+*.iml
+.idea/
+.gradle/
+/local.properties
+/android/
+/ios/
+/build/
+*.apk
+*.aab
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Dart
+.dart_tool/
+.packages
+.pub/
+build/
+*.g.dart
+*.freezed.dart
+
+# IDE
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Environment
+.env
+.env.local
+firebase_options.dart
+google-services.json
+GoogleService-Info.plist
+
+# Node/GitHub Actions
+node_modules/
+coverage/

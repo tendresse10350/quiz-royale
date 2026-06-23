@@ -1,0 +1,80 @@
+name: quiz_royale
+description: Quiz Royale - Le jeu de quiz multijoueur ultime
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  provider: ^6.1.1
+
+  # Backend & Temps réel
+  firebase_core: ^4.11.0
+  firebase_auth: ^6.5.3
+  cloud_firestore: ^6.6.0
+  firebase_database: ^12.4.3
+  firebase_storage: ^13.4.3
+
+  # Navigation
+  go_router: ^13.0.0
+
+  # UI & Animations
+  flutter_animate: ^4.3.0
+  lottie: ^2.7.0
+  confetti: ^0.7.0
+  google_fonts: ^6.1.0
+  flutter_svg: ^2.0.9
+
+  # Audio
+  audioplayers: ^5.2.1
+  just_audio: ^0.9.36
+
+  # Utils
+  shared_preferences: ^2.2.2
+  uuid: ^4.2.2
+  intl: 0.20.2
+  cached_network_image: ^3.3.1
+  shimmer: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+  # Monétisation
+  google_mobile_ads: ^4.0.0
+  in_app_purchase: ^3.1.13
+
+  # Social & Chat
+  cloud_functions: ^6.3.3
+
+  # Anti-triche & Sécurité
+  flutter_windowmanager: ^0.2.0
+  screenshot: ^2.1.0
+
+  # Localisation
+  flutter_localizations:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  build_runner: ^2.4.7
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/sounds/
+    - assets/fonts/
+
+  # COMMENTE TOUTE CETTE SECTION POUR L'INSTANT
+  # fonts:
+  #   - family: RoyalFont
+  #     fonts:
+  #       - asset: assets/fonts/RoyalFont-Regular.ttf
+  #       - asset: assets/fonts/RoyalFont-Bold.ttf
+  #         weight: 700
